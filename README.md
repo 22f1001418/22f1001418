@@ -13,4 +13,4 @@ Also: [Quiz Master v2](https://github.com/22f1001418/mad-2-quiz-master-v2), a fu
 
 ## Toolbox
 
-<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pandas,numpy,flask,vue,js,sqlite,git,vscode&theme=dark" alt="Python, scikit-learn, TensorFlow, pandas, NumPy, Flask, Vue, JavaScript, SQLite, Git, VS Code">
+<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,flask,vue,js,sqlite,git,vscode&theme=dark" alt="Python, scikit-learn, TensorFlow, Flask, Vue, JavaScript, SQLite, Git, VS Code">
