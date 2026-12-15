@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200" role="img" aria-label="System threat forecast. A model that forecasts which systems are at risk.">
+<style>
+.t{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.tl{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 8s linear infinite}
+.pu{opacity:0;animation:pu 8s linear infinite}
+.ring{opacity:0;transform-box:fill-box;transform-origin:center;animation:ring 8s ease-out infinite}
+@keyframes dr{0%{stroke-dashoffset:1}70%,92%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:1}}
+@keyframes pu{0%,52%{opacity:0}54%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes ring{0%,52%{opacity:0;transform:scale(1)}54%{opacity:.9;transform:scale(1)}72%{opacity:0;transform:scale(4)}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.tl{stroke-dashoffset:0}.pu{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="439" height="199" rx="12" fill="#12151F" stroke="#262C40"/>
+<text x="28" y="44" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="21" font-weight="600" fill="#E8E6E1">System threat forecast</text>
+<text x="28" y="68" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8A90A6">A model that forecasts which systems are at risk.</text>
+<line x1="28" y1="108" x2="412" y2="108" stroke="#FF6B5A" stroke-width="1" stroke-dasharray="4 4" opacity=".7"/>
+<path class="t tl" pathLength="1" stroke="#7FD4E8" stroke-width="2" d="M28.0 149.4 L36.0 150.6 L44.0 154.7 L52.0 148.9 L60.0 148.9 L68.0 149.4 L76.0 144.0 L84.0 147.3 L92.0 148.0 L100.0 149.3 L108.0 140.1 L116.0 141.8 L124.0 138.3 L132.0 146.0 L140.0 143.7 L148.0 134.9 L156.0 145.1 L164.0 143.8 L172.0 138.9 L180.0 137.3 L188.0 130.6 L196.0 127.7 L204.0 132.5 L212.0 125.6 L220.0 125.8 L228.0 125.1 L236.0 121.1 L244.0 124.9 L252.0 123.1 L260.0 126.4 L268.0 121.0 L276.0 120.9 L284.0 117.6 L292.0 117.9 L300.0 113.8 L308.0 109.9 L316.0 116.8 L324.0 115.1 L332.0 111.4 L340.0 108.0 L348.0 101.5 L356.0 98.6 L364.0 97.4 L372.0 92.8 L380.0 99.3 L388.0 92.9 L396.0 96.2 L404.0 88.7 L412.0 93.5"/>
+<circle class="pu" cx="348.0" cy="101.5" r="4" fill="#FF6B5A"/>
+<circle class="ring" cx="348.0" cy="101.5" r="4" fill="none" stroke="#FF6B5A"/>
+<text x="28" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8A90A6">Jupyter Notebook</text>
+</svg>
